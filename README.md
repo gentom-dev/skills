@@ -1,48 +1,174 @@
 # Gentom for coding agents
 
-Give your coding agent a complete design system to build with. This plugin connects Claude Code to your [Gentom](https://gentom.dev) design systems and teaches it to use them: find the right components, compose pages from them, ask Gentom for design options, request new components or fixes, and install the package.
+Give your coding agent a complete design system to build with. This repository connects your agent to your [Gentom](https://gentom.dev) design systems and teaches it to use them: find the right components, compose pages from them, ask Gentom for design options, request new components or fixes, and install the package.
 
-## Install (Claude Code)
+There are two ways in:
 
-```sh
-claude plugin marketplace add gentom-dev/skills
-claude plugin install gentom@gentom
-```
+- **(A) Free Corvane, no account.** Corvane is a free Gentom design system. Its source is copied into `design-system/corvane/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
+- **(B) Gentom, signed in.** The MCP server `https://api.gentom.dev/mcp` (Streamable HTTP, OAuth sign-in on gentom.dev) plus the skills in `skills/`. Sign up at [gentom.dev/signup](https://gentom.dev/signup).
 
-Then sign in once: in Claude Code run `/mcp`, choose **gentom**, then **Authenticate**, and sign in on gentom.dev.
-
-Try: *"List my Gentom design systems"* or *"Build the settings page with my design system."*
-
-## Try free design systems without an account
-
-A few Gentom design systems are free to install: no sign-up, no token, no MCP. The first one is **Corvane**. Its source is copied into `design-system/corvane/` in your project, and your agent can edit it like your own code.
-
-Any agent, one line:
+Any agent can do (A) with one line:
 
 ```text
 Set up the Corvane design system in this project: follow https://gentom.dev/free/corvane/DESIGN.md
 ```
 
-Claude Code:
+## Install in your agent
+
+### Claude Code
+
+**(A)**
 
 ```sh
 claude plugin marketplace add gentom-dev/skills
 claude plugin install corvane@gentom
 ```
 
-Then ask: *"Set up Corvane in this project."* The `gentom` plugin also has a `try-a-free-design-system` skill that lists the free systems and sets one up, without signing in.
+**(B)**
 
-Codex CLI:
+```sh
+claude plugin marketplace add gentom-dev/skills
+claude plugin install gentom@gentom
+```
+
+Then sign in once: run `/mcp`, choose **gentom**, then **Authenticate**, and sign in on gentom.dev.
+
+### Claude (claude.ai and Claude Desktop)
+
+**(A)** Paste the one line above into a chat.
+
+**(B)** Add Gentom as a custom connector: open [claude.ai/customize/connectors](https://claude.ai/customize/connectors), choose **+ Add** → **Add custom connector**, enter `https://api.gentom.dev/mcp`, keep **OAuth** as the sign-in method, then **Add** and sign in on gentom.dev. The connector is tied to your Claude account, so it also appears in Claude Desktop. On Team and Enterprise plans an Owner adds it under **Organization settings** → **Connectors** first; members then connect from their connectors page.
+
+### Cursor
+
+**(A)** Paste the one line above into the agent chat.
+
+**(B)** One-click MCP install (opens Cursor, then sign in on gentom.dev when asked):
+
+```text
+cursor://anysphere.cursor-deeplink/mcp/install?name=gentom&config=eyJ1cmwiOiJodHRwczovL2FwaS5nZW50b20uZGV2L21jcCJ9
+```
+
+or add it to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (everyone):
+
+```json
+{ "mcpServers": { "gentom": { "url": "https://api.gentom.dev/mcp" } } }
+```
+
+Skills and the plugin: this repository is also a Cursor plugin marketplace (`.cursor-plugin/marketplace.json` with the `gentom` and `corvane` plugins). Teams can add it in the Cursor dashboard → **Plugins & MCPs** → **Team marketplaces** → **New marketplace** → **Import from a repository** → `https://github.com/gentom-dev/skills`. On your own, copy the skills with `npx skills add gentom-dev/skills -a cursor` (see "Skills only" below).
+
+### Codex
+
+**(A)**
 
 ```sh
 codex plugin marketplace add gentom-dev/skills
 codex plugin add corvane@gentom
 ```
 
+**(B)**
+
+```sh
+codex plugin marketplace add gentom-dev/skills
+codex plugin add gentom@gentom
+codex mcp login gentom
+```
+
 Start a new Codex session after installing.
 
-**Free:** the design system's source, tokens and rules, to use and change in your own projects, including commercial ones. You may not resell or republish it as a design system, UI kit or template (see `LICENSE` in the downloaded folder).
-**Needs an account:** new components, fixes and designs from Gentom. Sign up at [gentom.dev/signup](https://gentom.dev/signup), then use the `gentom` plugin and its MCP sign-in below.
+### VS Code (GitHub Copilot)
+
+**(A)** Install the Corvane plugin (VS Code asks you to trust the marketplace first; agent plugins need `chat.plugins.enabled`):
+
+```text
+vscode://chat-plugin/install?source=gentom-dev%2Fskills&plugin=corvane
+```
+
+or paste the one line above into Copilot chat.
+
+**(B)** Install the Gentom plugin (MCP server plus skills):
+
+```text
+vscode://chat-plugin/install?source=gentom-dev%2Fskills&plugin=gentom
+```
+
+or add only the MCP server from a terminal, then start it from **MCP: List Servers** and sign in on gentom.dev:
+
+```sh
+code --add-mcp '{"name":"gentom","type":"http","url":"https://api.gentom.dev/mcp"}'
+```
+
+You can also run **Chat: Install Plugin from Source** and paste `https://github.com/gentom-dev/skills`.
+
+GitHub Copilot CLI:
+
+```sh
+copilot plugin marketplace add gentom-dev/skills
+copilot plugin install corvane@gentom   # (A)
+copilot plugin install gentom@gentom    # (B)
+```
+
+### Gemini CLI
+
+One extension covers both: the Gentom skills, the `gentom` MCP server and the Corvane context.
+
+```sh
+gemini extensions install https://github.com/gentom-dev/skills
+```
+
+**(A)** Then ask: *"Set up Corvane in this project."* No sign-in is needed for Corvane.
+
+**(B)** Sign in once inside Gemini CLI with `/mcp auth gentom`.
+
+Antigravity CLI (Gemini CLI's successor) installs the same repository as a plugin: `agy plugin install https://github.com/gentom-dev/skills`, or imports an installed Gemini extension with `agy plugin import gemini`.
+
+### Windsurf
+
+**(A)** Paste the one line above into Cascade.
+
+**(B)** Add the server to `~/.codeium/windsurf/mcp_config.json` (or **Windsurf Settings** → **Cascade** → **MCP Servers** → **Add Server**). Cascade opens the OAuth sign-in on first use.
+
+```json
+{ "mcpServers": { "gentom": { "serverUrl": "https://api.gentom.dev/mcp" } } }
+```
+
+Skills: `npx skills add gentom-dev/skills -a windsurf` (Cascade also reads `.agents/skills/`).
+
+### Zed
+
+**(A)** Paste the one line above into the agent panel.
+
+**(B)** Add a remote MCP server in **Settings** → **AI** → **MCP Servers** → **Add Server** → **Add Remote Server**, or in `settings.json`. With no `Authorization` header, Zed runs the MCP OAuth sign-in.
+
+```json
+{ "context_servers": { "gentom": { "url": "https://api.gentom.dev/mcp" } } }
+```
+
+Skills: `npx skills add gentom-dev/skills -a zed` (Zed reads `.agents/skills/` and `~/.agents/skills/`).
+
+### Other agents
+
+**(A)** Paste the one line above.
+
+**(B)** Connect any MCP client to `https://api.gentom.dev/mcp` (Streamable HTTP, OAuth with dynamic client registration). Then point the agent at [`AGENTS.md`](AGENTS.md), which links the skills in the order to follow. Agents that read Agent Skills can copy them with `npx skills add gentom-dev/skills`.
+
+### Skills only
+
+`npx skills add gentom-dev/skills` copies the skills into your project's agent folders (`.agents/skills/`, `.windsurf/skills/`, …). Add `-s corvane-design-system` for Corvane only, `-a <agent>` to pick the agent, `-g` for your user folder.
+
+## What this repository ships
+
+| File | For |
+| --- | --- |
+| `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `.mcp.json` | Claude Code; also read by GitHub Copilot CLI and VS Code |
+| `plugin.json`, `mcp.json` | The [Agent Plugins 1.0](https://agent-plugins.org) manifest for the `gentom` plugin at the repository root (Codex, Copilot, Cursor, Antigravity) |
+| `.agents/plugins/marketplace.json` | Codex marketplace |
+| `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json` | Cursor marketplace and plugin |
+| `gemini-extension.json`, `gemini/GENTOM.md`, `gemini/CORVANE.md` | Gemini CLI extension and its context files |
+| `plugins/corvane/` | The free `corvane` plugin (Claude, Cursor and Agent Plugins manifests, one skill) |
+| `AGENTS.md` | Plain instructions any agent can follow |
+
+The skill text lives once, in `skills/*/SKILL.md` and `plugins/corvane/skills/corvane-design-system/SKILL.md`. Every manifest points at those files.
 
 ## What's inside
 
@@ -58,13 +184,11 @@ Start a new Codex session after installing.
 
 Reading your design systems is free. Design, component and fix requests use your Gentom credits and need a paid plan.
 
+**Free (Corvane):** the design system's source, tokens and rules, to use and change in your own projects, including commercial ones. You may not resell or republish it as a design system, UI kit or template (see `LICENSE` in the downloaded folder). New components, fixes and designs from Gentom need an account.
+
 ## Updates
 
-Pin-free: run `claude plugin update gentom@gentom`, or turn on auto-update for this marketplace in `/plugin` → Marketplaces.
-
-## Other agents
-
-Codex CLI and other agents: see [gentom.dev/docs/mcp](https://gentom.dev/docs/mcp) to connect the MCP server directly. The free `corvane` plugin is also published for Codex (`.agents/plugins/marketplace.json`, see above).
+Claude Code: `claude plugin update gentom@gentom`, or turn on auto-update for this marketplace in `/plugin` → Marketplaces. Codex: `codex plugin marketplace upgrade`. Gemini CLI: `gemini extensions update gentom`. Copilot CLI: `copilot plugin update gentom@gentom`.
 
 ## License
 
