@@ -1,0 +1,32 @@
+{
+  "name": "gentom",
+  "interface": {
+    "displayName": "Gentom"
+  },
+  "plugins": [
+    {
+      "name": "gentom",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/gentom-dev/skills.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "corvane",
+      "source": {
+        "source": "local",
+        "path": "./plugins/corvane"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

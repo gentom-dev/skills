@@ -1,0 +1,9 @@
+{
+  "name": "gentom",
+  "version": "0.1.0",
+  "description": "Gentom design systems for Gemini CLI: build with your Gentom design system over MCP (OAuth sign-in), or set up the free Corvane design system with no account.",
+  "mcpServers": {
+    "gentom": { "httpUrl": "https://api.gentom.dev/mcp" }
+  },
+  "contextFileName": ["gemini/GENTOM.md", "gemini/CORVANE.md"]
+}
