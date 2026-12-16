@@ -9,7 +9,7 @@ There are two ways in:
 
 ### Free design systems, one plugin each
 
-Each free design system also has its own one-command plugin. In Claude Code: `claude plugin marketplace add gentom-dev/skills && claude plugin install <plugin>`. In Codex: `codex plugin marketplace add gentom-dev/skills && codex plugin add <plugin>`.
+Each free design system also has its own one-command plugin. In Claude Code, for the current project: `claude plugin marketplace add gentom-dev/skills --scope project && claude plugin install <plugin> --scope project` (use `--scope user` instead to install it for all your projects). In Codex: `codex plugin marketplace add gentom-dev/skills && codex plugin add <plugin>` (Codex installs plugins for your user, not per project).
 
 | Design system | For | Plugin | Setup |
 | --- | --- | --- | --- |
@@ -37,16 +37,18 @@ Set up the Corvane design system in this project: follow https://gentom.dev/free
 **(A)**
 
 ```sh
-claude plugin marketplace add gentom-dev/skills
-claude plugin install corvane@gentom
+claude plugin marketplace add gentom-dev/skills --scope project
+claude plugin install corvane@gentom --scope project
 ```
 
 **(B)**
 
 ```sh
-claude plugin marketplace add gentom-dev/skills
-claude plugin install gentom@gentom
+claude plugin marketplace add gentom-dev/skills --scope project
+claude plugin install gentom@gentom --scope project
 ```
+
+`--scope project` installs for the current project only and is written to its `.claude/settings.json`, so everyone on the repository gets it. Use `--scope user` (Claude Code's default) to install for all your projects, or `--scope local` for this project on your machine only.
 
 Then sign in once: run `/mcp`, choose **gentom**, then **Authenticate**, and sign in on gentom.dev.
 

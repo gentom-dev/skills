@@ -145,5 +145,5 @@ upsertLine(
   `- ${name}: [\`plugins/${slug}/skills/${slug}-design-system/SKILL.md\`](plugins/${slug}/skills/${slug}-design-system/SKILL.md), set up from https://gentom.dev/free/${slug}/DESIGN.md`,
 );
 
-console.log(`plugins/${slug} ready. Install: claude plugin install ${slug}@gentom / codex plugin add ${slug}@gentom`);
+console.log(`plugins/${slug} ready. Install: claude plugin install ${slug}@gentom --scope project / codex plugin add ${slug}@gentom`);
 console.log(`Check: claude plugin validate . --strict && claude plugin validate plugins/${slug} --strict`);
