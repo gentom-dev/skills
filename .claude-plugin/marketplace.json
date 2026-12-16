@@ -1,0 +1,12 @@
+{
+  "name": "gentom",
+  "owner": { "name": "Gentom", "email": "team@gentom.dev", "url": "https://gentom.dev" },
+  "description": "Gentom: complete design systems your coding agent builds with.",
+  "plugins": [
+    {
+      "name": "gentom",
+      "source": "./",
+      "description": "Connects your agent to your Gentom design systems (MCP) and teaches it to build with them."
+    }
+  ]
+}

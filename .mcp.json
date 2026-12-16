@@ -1,0 +1,3 @@
+{
+  "gentom": { "type": "http", "url": "https://api.gentom.dev/mcp" }
+}
