@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tallyport",
+  "version": "0.1.0",
+  "description": "Set up and build with Tallyport, a free Gentom design system. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call. No sign-up, no token, no MCP: the source is copied into design-system/tallyport/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev",
+    "url": "https://gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/tallyport/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ]
+}

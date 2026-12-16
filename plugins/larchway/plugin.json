@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "larchway",
+  "version": "0.1.0",
+  "description": "Set up and build with Larchway, a free Gentom design system. A calm, technical design system for learning and developer products: hairline surfaces, one confident green, and components for lessons, editors, progress and plans. No sign-up, no token, no MCP: the source is copied into design-system/larchway/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev",
+    "url": "https://gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/larchway/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ]
+}

@@ -7,6 +7,23 @@ There are two ways in:
 - **(A) Free Corvane, no account.** Corvane is a free Gentom design system. Its source is copied into `design-system/corvane/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
 - **(B) Gentom, signed in.** The MCP server `https://api.gentom.dev/mcp` (Streamable HTTP, OAuth sign-in on gentom.dev) plus the skills in `skills/`. Sign up at [gentom.dev/signup](https://gentom.dev/signup).
 
+### Free design systems, one plugin each
+
+Each free design system also has its own one-command plugin. In Claude Code: `claude plugin marketplace add gentom-dev/skills && claude plugin install <plugin>`. In Codex: `codex plugin marketplace add gentom-dev/skills && codex plugin add <plugin>`.
+
+| Design system | For | Plugin | Setup |
+| --- | --- | --- | --- |
+<!-- free-plugins:start -->
+| Corvane | Crisp, monochrome design system for deploy and hosting dashboards: project cards, deployment logs, domains, DNS records and environment variables. | `corvane@gentom` | [DESIGN.md](https://gentom.dev/free/corvane/DESIGN.md) |
+| Tallyport | Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call. | `tallyport@gentom` | [DESIGN.md](https://gentom.dev/free/tallyport/DESIGN.md) |
+| Wrenfold | Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases. | `wrenfold@gentom` | [DESIGN.md](https://gentom.dev/free/wrenfold/DESIGN.md) |
+| Inkwire | Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. | `inkwire@gentom` | [DESIGN.md](https://gentom.dev/free/inkwire/DESIGN.md) |
+| Larchway | A calm, technical design system for learning and developer products: hairline surfaces, one confident green, and components for lessons, editors, progress and plans. | `larchway@gentom` | [DESIGN.md](https://gentom.dev/free/larchway/DESIGN.md) |
+| Ondelle | Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker. | `ondelle@gentom` | [DESIGN.md](https://gentom.dev/free/ondelle/DESIGN.md) |
+<!-- free-plugins:end -->
+
+New ones are added with `node scripts/new-free-plugin.mjs <slug> "<Name>" "<description>"`.
+
 Any agent can do (A) with one line:
 
 ```text
@@ -55,7 +72,7 @@ or add it to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (everyone):
 { "mcpServers": { "gentom": { "url": "https://api.gentom.dev/mcp" } } }
 ```
 
-Skills and the plugin: this repository is also a Cursor plugin marketplace (`.cursor-plugin/marketplace.json` with the `gentom` and `corvane` plugins). Teams can add it in the Cursor dashboard → **Plugins & MCPs** → **Team marketplaces** → **New marketplace** → **Import from a repository** → `https://github.com/gentom-dev/skills`. On your own, copy the skills with `npx skills add gentom-dev/skills -a cursor` (see "Skills only" below).
+Skills and the plugin: this repository is also a Cursor plugin marketplace (`.cursor-plugin/marketplace.json` with the `gentom` plugin and one plugin per free design system). Teams can add it in the Cursor dashboard → **Plugins & MCPs** → **Team marketplaces** → **New marketplace** → **Import from a repository** → `https://github.com/gentom-dev/skills`. On your own, copy the skills with `npx skills add gentom-dev/skills -a cursor` (see "Skills only" below).
 
 ### Codex
 
@@ -164,11 +181,11 @@ Skills: `npx skills add gentom-dev/skills -a zed` (Zed reads `.agents/skills/` a
 | `plugin.json`, `mcp.json` | The [Agent Plugins 1.0](https://agent-plugins.org) manifest for the `gentom` plugin at the repository root (Codex, Copilot, Cursor, Antigravity) |
 | `.agents/plugins/marketplace.json` | Codex marketplace |
 | `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json` | Cursor marketplace and plugin |
-| `gemini-extension.json`, `gemini/GENTOM.md`, `gemini/CORVANE.md` | Gemini CLI extension and its context files |
-| `plugins/corvane/` | The free `corvane` plugin (Claude, Cursor and Agent Plugins manifests, one skill) |
+| `gemini-extension.json`, `gemini/GENTOM.md`, `gemini/<NAME>.md` | Gemini CLI extension and its context files |
+| `plugins/<slug>/` | One free plugin per free design system, made from `plugins/corvane/` by `scripts/new-free-plugin.mjs` (Claude, Cursor and Agent Plugins manifests, one skill) |
 | `AGENTS.md` | Plain instructions any agent can follow |
 
-The skill text lives once, in `skills/*/SKILL.md` and `plugins/corvane/skills/corvane-design-system/SKILL.md`. Every manifest points at those files.
+The skill text lives once, in `skills/*/SKILL.md` and `plugins/*/skills/*/SKILL.md`. Every manifest points at those files.
 
 ## What's inside
 
@@ -180,7 +197,7 @@ The skill text lives once, in `skills/*/SKILL.md` and `plugins/corvane/skills/co
 | `change-a-component` skill | Routes missing components, new props or looks, bugs and token changes to Gentom instead of local forks. |
 | `install-a-package` skill | Sets up the private registry and installs or updates the package without committing a token. |
 | `try-a-free-design-system` skill | Lists Gentom's free design systems and sets one up from its public DESIGN.md. No MCP or sign-in. |
-| `corvane` plugin | A separate plugin (`plugins/corvane`) that sets up and builds with the free Corvane design system. No MCP or sign-in. |
+| Free design system plugins | One plugin per free design system (`plugins/<slug>`, see the table above) that sets it up and builds with it. No MCP or sign-in. |
 
 Reading your design systems is free. Design, component and fix requests use your Gentom credits and need a paid plan.
 
