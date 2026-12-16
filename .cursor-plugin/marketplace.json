@@ -1,0 +1,17 @@
+{
+  "name": "gentom",
+  "owner": { "name": "Gentom", "email": "team@gentom.dev" },
+  "metadata": { "description": "Gentom: complete design systems your coding agent builds with." },
+  "plugins": [
+    {
+      "name": "gentom",
+      "source": ".",
+      "description": "Connects your agent to your Gentom design systems (MCP, OAuth sign-in) and teaches it to build with them."
+    },
+    {
+      "name": "corvane",
+      "source": "plugins/corvane",
+      "description": "The Corvane design system, free to install with no sign-up: sets it up in your project and builds UI with it."
+    }
+  ]
+}

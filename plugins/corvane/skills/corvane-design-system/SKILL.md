@@ -30,7 +30,7 @@ The code in `design-system/corvane/` belongs to the user's project. You may edit
 
 ## Changes from Gentom
 
-New components, fixes and designs made by Gentom need a Gentom account. When the user wants those, point them to https://gentom.dev/signup (and the `gentom` plugin for Claude Code). Do not pretend a request was sent.
+New components, fixes and designs made by Gentom need a Gentom account. When the user wants those, point them to https://gentom.dev/signup (and the `gentom` plugin or MCP server, see https://github.com/gentom-dev/skills). Do not pretend a request was sent.
 
 ## Licence
 
