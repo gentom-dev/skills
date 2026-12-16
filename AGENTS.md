@@ -8,6 +8,17 @@ To set up Corvane in a project, fetch https://gentom.dev/free/corvane/DESIGN.md 
 
 After setup, for any UI work in a project that has `design-system/corvane/`, follow [`plugins/corvane/skills/corvane-design-system/SKILL.md`](plugins/corvane/skills/corvane-design-system/SKILL.md).
 
+Every free design system has the same setup and its own skill:
+
+<!-- free-plugins:start -->
+- Corvane: [`plugins/corvane/skills/corvane-design-system/SKILL.md`](plugins/corvane/skills/corvane-design-system/SKILL.md), set up from https://gentom.dev/free/corvane/DESIGN.md
+- Tallyport: [`plugins/tallyport/skills/tallyport-design-system/SKILL.md`](plugins/tallyport/skills/tallyport-design-system/SKILL.md), set up from https://gentom.dev/free/tallyport/DESIGN.md
+- Wrenfold: [`plugins/wrenfold/skills/wrenfold-design-system/SKILL.md`](plugins/wrenfold/skills/wrenfold-design-system/SKILL.md), set up from https://gentom.dev/free/wrenfold/DESIGN.md
+- Inkwire: [`plugins/inkwire/skills/inkwire-design-system/SKILL.md`](plugins/inkwire/skills/inkwire-design-system/SKILL.md), set up from https://gentom.dev/free/inkwire/DESIGN.md
+- Larchway: [`plugins/larchway/skills/larchway-design-system/SKILL.md`](plugins/larchway/skills/larchway-design-system/SKILL.md), set up from https://gentom.dev/free/larchway/DESIGN.md
+- Ondelle: [`plugins/ondelle/skills/ondelle-design-system/SKILL.md`](plugins/ondelle/skills/ondelle-design-system/SKILL.md), set up from https://gentom.dev/free/ondelle/DESIGN.md
+<!-- free-plugins:end -->
+
 To see which other design systems are free, follow [`skills/try-a-free-design-system/SKILL.md`](skills/try-a-free-design-system/SKILL.md).
 
 ## B. Gentom for signed-in users (MCP)

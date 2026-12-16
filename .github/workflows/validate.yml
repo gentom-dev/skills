@@ -9,7 +9,9 @@ jobs:
         with: { node-version: 22 }
       - run: npm install -g @anthropic-ai/claude-code
       - run: claude plugin validate . --strict
-      - run: claude plugin validate plugins/corvane --strict
+      - name: Validate every plugin
+        run: |
+          for dir in plugins/*/; do claude plugin validate "$dir" --strict; done
       - name: No secrets in the repo
         run: |
           if grep -rEn "ds_fix_[A-Za-z0-9]|gtm_[A-Za-z0-9]{6,}|gat_[A-Za-z0-9]{6,}" --exclude-dir=.git .; then

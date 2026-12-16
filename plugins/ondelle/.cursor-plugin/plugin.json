@@ -1,0 +1,23 @@
+{
+  "name": "ondelle",
+  "displayName": "Ondelle",
+  "version": "0.1.0",
+  "description": "Set up and build with Ondelle, a free Gentom design system. Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker. No sign-up, no token, no MCP: the source is copied into design-system/ondelle/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/ondelle/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "skills": "./skills/"
+}
