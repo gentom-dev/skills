@@ -20,6 +20,9 @@ Each free design system also has its own one-command plugin. In Claude Code, for
 | Inkwire | Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. | `inkwire@gentom` | [DESIGN.md](https://gentom.dev/free/inkwire/DESIGN.md) |
 | Larchway | A calm, technical design system for learning and developer products: hairline surfaces, one confident green, and components for lessons, editors, progress and plans. | `larchway@gentom` | [DESIGN.md](https://gentom.dev/free/larchway/DESIGN.md) |
 | Ondelle | Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker. | `ondelle@gentom` | [DESIGN.md](https://gentom.dev/free/ondelle/DESIGN.md) |
+| Brisora | Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. | `brisora@gentom` | [DESIGN.md](https://gentom.dev/free/brisora/DESIGN.md) |
+| Cairnly | Connected-workspace design system for docs, wikis and databases: pages, wiki and database views. | `cairnly@gentom` | [DESIGN.md](https://gentom.dev/free/cairnly/DESIGN.md) |
+| Fellwick | Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers. | `fellwick@gentom` | [DESIGN.md](https://gentom.dev/free/fellwick/DESIGN.md) |
 <!-- free-plugins:end -->
 
 New ones are added with `node scripts/new-free-plugin.mjs <slug> "<Name>" "<description>"`.

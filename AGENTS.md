@@ -17,6 +17,9 @@ Every free design system has the same setup and its own skill:
 - Inkwire: [`plugins/inkwire/skills/inkwire-design-system/SKILL.md`](plugins/inkwire/skills/inkwire-design-system/SKILL.md), set up from https://gentom.dev/free/inkwire/DESIGN.md
 - Larchway: [`plugins/larchway/skills/larchway-design-system/SKILL.md`](plugins/larchway/skills/larchway-design-system/SKILL.md), set up from https://gentom.dev/free/larchway/DESIGN.md
 - Ondelle: [`plugins/ondelle/skills/ondelle-design-system/SKILL.md`](plugins/ondelle/skills/ondelle-design-system/SKILL.md), set up from https://gentom.dev/free/ondelle/DESIGN.md
+- Brisora: [`plugins/brisora/skills/brisora-design-system/SKILL.md`](plugins/brisora/skills/brisora-design-system/SKILL.md), set up from https://gentom.dev/free/brisora/DESIGN.md
+- Cairnly: [`plugins/cairnly/skills/cairnly-design-system/SKILL.md`](plugins/cairnly/skills/cairnly-design-system/SKILL.md), set up from https://gentom.dev/free/cairnly/DESIGN.md
+- Fellwick: [`plugins/fellwick/skills/fellwick-design-system/SKILL.md`](plugins/fellwick/skills/fellwick-design-system/SKILL.md), set up from https://gentom.dev/free/fellwick/DESIGN.md
 <!-- free-plugins:end -->
 
 To see which other design systems are free, follow [`skills/try-a-free-design-system/SKILL.md`](skills/try-a-free-design-system/SKILL.md).

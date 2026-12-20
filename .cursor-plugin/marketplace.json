@@ -42,6 +42,21 @@
       "name": "ondelle",
       "source": "plugins/ondelle",
       "description": "The Ondelle design system, free to install with no sign-up. Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker."
+    },
+    {
+      "name": "brisora",
+      "source": "plugins/brisora",
+      "description": "The Brisora design system, free to install with no sign-up. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents."
+    },
+    {
+      "name": "cairnly",
+      "source": "plugins/cairnly",
+      "description": "The Cairnly design system, free to install with no sign-up. Connected-workspace design system for docs, wikis and databases: pages, wiki and database views."
+    },
+    {
+      "name": "fellwick",
+      "source": "plugins/fellwick",
+      "description": "The Fellwick design system, free to install with no sign-up. Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers."
     }
   ]
 }
