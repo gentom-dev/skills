@@ -4,7 +4,7 @@ Give your coding agent a complete design system to build with. This repository c
 
 There are two ways in:
 
-- **(A) Free design systems, no account.** Six Gentom design systems are free: Brisora, Cairnly, Fellwick, Inkwire, Wrenfold and Tallyport. The one you pick is copied into `design-system/<slug>/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
+- **(A) Free design systems, no account.** Six Gentom design systems are free: Siftwell, Brisora, Fellwick, Inkwire, Wrenfold and Tallyport. The one you pick is copied into `design-system/<slug>/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
 - **(B) Gentom, signed in.** The MCP server `https://api.gentom.dev/mcp` (Streamable HTTP, OAuth sign-in on gentom.dev) plus the skills in `skills/`. Sign up at [gentom.dev/signup](https://gentom.dev/signup).
 
 ### Free design systems, one plugin each
@@ -14,11 +14,11 @@ Each free design system also has its own one-command plugin. In Claude Code, for
 | Design system | For | Plugin | Setup |
 | --- | --- | --- | --- |
 <!-- free-plugins:start -->
+| Siftwell | Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs. | `siftwell@gentom` | [DESIGN.md](https://gentom.dev/free/siftwell/DESIGN.md) |
 | Tallyport | Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call. | `tallyport@gentom` | [DESIGN.md](https://gentom.dev/free/tallyport/DESIGN.md) |
 | Wrenfold | Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases. | `wrenfold@gentom` | [DESIGN.md](https://gentom.dev/free/wrenfold/DESIGN.md) |
 | Inkwire | Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. | `inkwire@gentom` | [DESIGN.md](https://gentom.dev/free/inkwire/DESIGN.md) |
 | Brisora | Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. | `brisora@gentom` | [DESIGN.md](https://gentom.dev/free/brisora/DESIGN.md) |
-| Cairnly | Connected-workspace design system for docs, wikis and databases: pages, wiki and database views. | `cairnly@gentom` | [DESIGN.md](https://gentom.dev/free/cairnly/DESIGN.md) |
 | Fellwick | Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers. | `fellwick@gentom` | [DESIGN.md](https://gentom.dev/free/fellwick/DESIGN.md) |
 <!-- free-plugins:end -->
 
@@ -27,7 +27,7 @@ New ones are added with `node scripts/new-free-plugin.mjs <slug> "<Name>" "<desc
 Any agent can do (A) with one line:
 
 ```text
-Set up the Brisora design system in this project: follow https://gentom.dev/free/brisora/DESIGN.md
+Set up the Siftwell design system in this project: follow https://gentom.dev/free/siftwell/DESIGN.md
 ```
 
 ## Install in your agent
@@ -38,7 +38,7 @@ Set up the Brisora design system in this project: follow https://gentom.dev/free
 
 ```sh
 claude plugin marketplace add gentom-dev/skills --scope project
-claude plugin install brisora@gentom --scope project
+claude plugin install siftwell@gentom --scope project
 ```
 
 **(B)**
@@ -82,7 +82,7 @@ Skills and the plugin: this repository is also a Cursor plugin marketplace (`.cu
 
 ```sh
 codex plugin marketplace add gentom-dev/skills
-codex plugin add brisora@gentom
+codex plugin add siftwell@gentom
 ```
 
 **(B)**
@@ -97,10 +97,10 @@ Start a new Codex session after installing.
 
 ### VS Code (GitHub Copilot)
 
-**(A)** Install the Brisora plugin (VS Code asks you to trust the marketplace first; agent plugins need `chat.plugins.enabled`):
+**(A)** Install the Siftwell plugin (VS Code asks you to trust the marketplace first; agent plugins need `chat.plugins.enabled`):
 
 ```text
-vscode://chat-plugin/install?source=gentom-dev%2Fskills&plugin=brisora
+vscode://chat-plugin/install?source=gentom-dev%2Fskills&plugin=siftwell
 ```
 
 or paste the one line above into Copilot chat.
@@ -123,7 +123,7 @@ GitHub Copilot CLI:
 
 ```sh
 copilot plugin marketplace add gentom-dev/skills
-copilot plugin install brisora@gentom   # (A)
+copilot plugin install siftwell@gentom   # (A)
 copilot plugin install gentom@gentom    # (B)
 ```
 
@@ -135,7 +135,7 @@ One extension covers both: the Gentom skills, the `gentom` MCP server and the fr
 gemini extensions install https://github.com/gentom-dev/skills
 ```
 
-**(A)** Then ask: *"Set up Brisora in this project."* No sign-in is needed for a free design system.
+**(A)** Then ask: *"Set up Siftwell in this project."* No sign-in is needed for a free design system.
 
 **(B)** Sign in once inside Gemini CLI with `/mcp auth gentom`.
 
@@ -173,7 +173,7 @@ Skills: `npx skills add gentom-dev/skills -a zed` (Zed reads `.agents/skills/` a
 
 ### Skills only
 
-`npx skills add gentom-dev/skills` copies the skills into your project's agent folders (`.agents/skills/`, `.windsurf/skills/`, …). Add `-s brisora-design-system` for Brisora only, `-a <agent>` to pick the agent, `-g` for your user folder.
+`npx skills add gentom-dev/skills` copies the skills into your project's agent folders (`.agents/skills/`, `.windsurf/skills/`, …). Add `-s siftwell-design-system` for Siftwell only, `-a <agent>` to pick the agent, `-g` for your user folder.
 
 ## What this repository ships
 
@@ -184,7 +184,7 @@ Skills: `npx skills add gentom-dev/skills -a zed` (Zed reads `.agents/skills/` a
 | `.agents/plugins/marketplace.json` | Codex marketplace |
 | `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json` | Cursor marketplace and plugin |
 | `gemini-extension.json`, `gemini/GENTOM.md`, `gemini/<NAME>.md` | Gemini CLI extension and its context files |
-| `plugins/<slug>/` | One free plugin per free design system, made from `plugins/corvane/` by `scripts/new-free-plugin.mjs` (`plugins/corvane/` is only the template: Corvane is no longer free and is not listed in the marketplaces) (Claude, Cursor and Agent Plugins manifests, one skill) |
+| `plugins/<slug>/` | One free plugin per free design system, made from `plugins/corvane/` by `scripts/new-free-plugin.mjs` (`plugins/corvane/` and `gemini/CORVANE.md` are only the template: Corvane is no longer free and is not listed in the marketplaces or the Gemini extension) (Claude, Cursor and Agent Plugins manifests, one skill) |
 | `AGENTS.md` | Plain instructions any agent can follow |
 
 The skill text lives once, in `skills/*/SKILL.md` and `plugins/*/skills/*/SKILL.md`. Every manifest points at those files.
