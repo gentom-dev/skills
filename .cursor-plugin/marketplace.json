@@ -14,11 +14,6 @@
       "description": "Connects your agent to your Gentom design systems (MCP, OAuth sign-in) and teaches it to build with them."
     },
     {
-      "name": "corvane",
-      "source": "plugins/corvane",
-      "description": "The Corvane design system, free to install with no sign-up: sets it up in your project and builds UI with it."
-    },
-    {
       "name": "tallyport",
       "source": "plugins/tallyport",
       "description": "The Tallyport design system, free to install with no sign-up. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call."
@@ -32,16 +27,6 @@
       "name": "inkwire",
       "source": "plugins/inkwire",
       "description": "The Inkwire design system, free to install with no sign-up. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports."
-    },
-    {
-      "name": "larchway",
-      "source": "plugins/larchway",
-      "description": "The Larchway design system, free to install with no sign-up. A calm, technical design system for learning and developer products: hairline surfaces, one confident green, and components for lessons, editors, progress and plans."
-    },
-    {
-      "name": "ondelle",
-      "source": "plugins/ondelle",
-      "description": "The Ondelle design system, free to install with no sign-up. Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker."
     },
     {
       "name": "brisora",

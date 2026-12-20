@@ -17,18 +17,6 @@
       "category": "Design"
     },
     {
-      "name": "corvane",
-      "source": {
-        "source": "local",
-        "path": "./plugins/corvane"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
       "name": "tallyport",
       "source": {
         "source": "local",
@@ -57,30 +45,6 @@
       "source": {
         "source": "local",
         "path": "./plugins/inkwire"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
-      "name": "larchway",
-      "source": {
-        "source": "local",
-        "path": "./plugins/larchway"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
-      "name": "ondelle",
-      "source": {
-        "source": "local",
-        "path": "./plugins/ondelle"
       },
       "policy": {
         "installation": "AVAILABLE",
