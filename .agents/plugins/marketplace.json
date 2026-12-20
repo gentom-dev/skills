@@ -17,6 +17,13 @@
       "category": "Design"
     },
     {
+      "name": "siftwell",
+      "source": {
+        "source": "local",
+        "path": "./plugins/siftwell"
+      }
+    },
+    {
       "name": "tallyport",
       "source": {
         "source": "local",
@@ -57,18 +64,6 @@
       "source": {
         "source": "local",
         "path": "./plugins/brisora"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
-      "name": "cairnly",
-      "source": {
-        "source": "local",
-        "path": "./plugins/cairnly"
       },
       "policy": {
         "installation": "AVAILABLE",

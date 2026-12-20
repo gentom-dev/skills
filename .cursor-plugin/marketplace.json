@@ -14,6 +14,11 @@
       "description": "Connects your agent to your Gentom design systems (MCP, OAuth sign-in) and teaches it to build with them."
     },
     {
+      "name": "siftwell",
+      "source": "plugins/siftwell",
+      "description": "The Siftwell design system, free to install with no sign-up. Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs."
+    },
+    {
       "name": "tallyport",
       "source": "plugins/tallyport",
       "description": "The Tallyport design system, free to install with no sign-up. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call."
@@ -32,11 +37,6 @@
       "name": "brisora",
       "source": "plugins/brisora",
       "description": "The Brisora design system, free to install with no sign-up. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents."
-    },
-    {
-      "name": "cairnly",
-      "source": "plugins/cairnly",
-      "description": "The Cairnly design system, free to install with no sign-up. Connected-workspace design system for docs, wikis and databases: pages, wiki and database views."
     },
     {
       "name": "fellwick",
