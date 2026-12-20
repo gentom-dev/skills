@@ -17,18 +17,6 @@
       "category": "Design"
     },
     {
-      "name": "corvane",
-      "source": {
-        "source": "local",
-        "path": "./plugins/corvane"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
       "name": "tallyport",
       "source": {
         "source": "local",
@@ -65,10 +53,10 @@
       "category": "Design"
     },
     {
-      "name": "larchway",
+      "name": "brisora",
       "source": {
         "source": "local",
-        "path": "./plugins/larchway"
+        "path": "./plugins/brisora"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -77,10 +65,22 @@
       "category": "Design"
     },
     {
-      "name": "ondelle",
+      "name": "cairnly",
       "source": {
         "source": "local",
-        "path": "./plugins/ondelle"
+        "path": "./plugins/cairnly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "fellwick",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fellwick"
       },
       "policy": {
         "installation": "AVAILABLE",

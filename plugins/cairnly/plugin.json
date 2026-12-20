@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "ondelle",
+  "name": "cairnly",
   "version": "0.1.0",
-  "description": "Set up and build with Ondelle, a free Gentom design system. Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker. No sign-up, no token, no MCP: the source is copied into design-system/ondelle/ in your project.",
+  "description": "Set up and build with Cairnly, a free Gentom design system. Connected-workspace design system for docs, wikis and databases: pages, wiki and database views. No sign-up, no token, no MCP: the source is copied into design-system/cairnly/ in your project.",
   "author": {
     "name": "Gentom",
     "email": "team@gentom.dev",
     "url": "https://gentom.dev"
   },
-  "homepage": "https://gentom.dev/free/ondelle/DESIGN.md",
+  "homepage": "https://gentom.dev/free/cairnly/DESIGN.md",
   "repository": "https://github.com/gentom-dev/skills",
   "license": "MIT",
   "keywords": [

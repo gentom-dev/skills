@@ -1,6 +1,6 @@
 ---
 name: try-a-free-design-system
-description: Use when the user wants to try a free Gentom design system, asks which Gentom design systems are free, or wants to set one up without an account ("try a free design system", "set up Corvane"). Needs no MCP connection, no sign-in and no token.
+description: Use when the user wants to try a free Gentom design system, asks which Gentom design systems are free, or wants to set one up without an account ("try a free design system", "set up Brisora"). Needs no MCP connection, no sign-in and no token.
 ---
 
 # Try a free design system

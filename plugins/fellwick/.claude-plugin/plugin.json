@@ -1,13 +1,13 @@
 {
-  "name": "ondelle",
+  "name": "fellwick",
   "version": "0.1.0",
-  "description": "Set up and build with Ondelle, a free Gentom design system. Ondelle design system: React, TypeScript and Tailwind v4 components and tokens for an AI presentation maker. No sign-up, no token, no MCP: the source is copied into design-system/ondelle/ in your project.",
+  "description": "Set up and build with Fellwick, a free Gentom design system. Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers. No sign-up, no token, no MCP: the source is copied into design-system/fellwick/ in your project.",
   "author": {
     "name": "Gentom",
     "email": "team@gentom.dev",
     "url": "https://gentom.dev"
   },
-  "homepage": "https://gentom.dev/free/ondelle/DESIGN.md",
+  "homepage": "https://gentom.dev/free/fellwick/DESIGN.md",
   "repository": "https://github.com/gentom-dev/skills",
   "license": "MIT",
   "keywords": [
