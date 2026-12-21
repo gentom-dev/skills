@@ -1,7 +1,7 @@
 {
   "name": "brisora",
   "displayName": "Brisora",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up and build with Brisora, a free Gentom design system. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. No sign-up, no token, no MCP: the source is copied into design-system/brisora/ in your project.",
   "author": {
     "name": "Gentom",

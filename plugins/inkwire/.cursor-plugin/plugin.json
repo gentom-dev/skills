@@ -1,7 +1,7 @@
 {
   "name": "inkwire",
   "displayName": "Inkwire",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up and build with Inkwire, a free Gentom design system. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. No sign-up, no token, no MCP: the source is copied into design-system/inkwire/ in your project.",
   "author": {
     "name": "Gentom",
