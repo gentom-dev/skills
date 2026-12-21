@@ -199,7 +199,7 @@ The skill text lives once, in `skills/*/SKILL.md` and `plugins/*/skills/*/SKILL.
 | `change-a-component` skill | Routes missing components, new props or looks, bugs and token changes to Gentom instead of local forks. |
 | `install-a-package` skill | Sets up the private registry and installs or updates the package without committing a token. |
 | `try-a-free-design-system` skill | Lists Gentom's free design systems and sets one up from its public DESIGN.md. No MCP or sign-in. |
-| Free design system plugins | One plugin per free design system (`plugins/<slug>`, see the table above) that sets it up and builds with it. No MCP or sign-in. |
+| Free design system plugins | One plugin per free design system (`plugins/<slug>`, see the table above). Once installed in a project, any request to build UI there ("build me a dashboard") sets the system up if needed and builds every app page inside its page frame from DESIGN.md. No MCP or sign-in. |
 
 Reading your design systems is free. Design, component and fix requests use your Gentom credits and need a paid plan.
 

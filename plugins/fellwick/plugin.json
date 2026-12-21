@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fellwick",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up and build with Fellwick, a free Gentom design system. Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers. No sign-up, no token, no MCP: the source is copied into design-system/fellwick/ in your project.",
   "author": {
     "name": "Gentom",

@@ -1,7 +1,7 @@
 {
   "name": "siftwell",
   "displayName": "Siftwell",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up and build with Siftwell, a free Gentom design system. Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs. No sign-up, no token, no MCP: the source is copied into design-system/siftwell/ in your project.",
   "author": {
     "name": "Gentom",

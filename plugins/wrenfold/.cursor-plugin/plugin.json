@@ -1,7 +1,7 @@
 {
   "name": "wrenfold",
   "displayName": "Wrenfold",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up and build with Wrenfold, a free Gentom design system. Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases. No sign-up, no token, no MCP: the source is copied into design-system/wrenfold/ in your project.",
   "author": {
     "name": "Gentom",
