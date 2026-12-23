@@ -19,7 +19,7 @@ If the request is a pattern this app already has (another settings form, another
 ## New layout or the user wants options → ask Gentom for a design
 
 1. Write a short spec: who uses it, what they need to get done, what is on the page today.
-2. If the app has a `gentom/product-map.md`, send the relevant excerpt (sibling pages, conventions). If not, write one from the app the first time (navigation, pages and the components each uses, conventions) and keep it in the repo.
+2. For the product map, write a few lines from the app's own code: navigation, the sibling pages with the components each uses, conventions. It is text for this request, not a file.
 3. **Screenshot of the user's current screen + "add something here":** attach the screenshot and say in the spec that it is the current screen to keep unchanged, captioned "current screen — keep unchanged".
 4. Call `request_design` (spec, platform, product map excerpt, reference images). It returns a job; follow it with `get_job` (about 2–4 minutes).
 5. **Show every option** — image, name, rationale — with the recommended one first and marked. Show every open question with the default Gentom assumed. If an option lists missing components, say what is missing and what you'll use meanwhile.
@@ -30,5 +30,6 @@ If the request is a pattern this app already has (another settings form, another
 
 ## Never
 
-- Never send the codebase to Gentom — only the spec, the product-map excerpt and screenshots.
+- Never send the codebase to Gentom — only the spec, the product-map lines and screenshots.
+- Never leave working files in the app: screenshots, option images, crops and request JSON stay in the system's temporary folder. Never create a `gentom` folder.
 - Never treat "recommended" as the user's choice.

@@ -1,6 +1,6 @@
 {
   "name": "gentom",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Gentom design systems for Gemini CLI: build with your Gentom design system over MCP (OAuth sign-in), or set up a free Gentom design system (Siftwell, Brisora and others) with no account.",
   "mcpServers": {
     "gentom": {
