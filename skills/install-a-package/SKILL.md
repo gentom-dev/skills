@@ -16,12 +16,14 @@ Gentom packages are private and served by Gentom's registry, only to the account
    ```
 
    Keep every other line of an existing `.npmrc`. Yarn 2+ reads `.yarnrc.yml` instead; the instructions give its `npmScopes` block.
-3. **The token lives outside the repo** as `GENTOM_TOKEN`: in the user's shell profile on their machine, and as a secret in CI and hosting (GitHub Actions, Vercel, Netlify, Docker builds). The user copies it from gentom.dev → Settings → Package install token. Never write the raw token into any file in the repository, and never print it.
+3. **The token is `GENTOM_TOKEN`**, in the app's `.env` (git must ignore it; add it to `.gitignore` if it is missing) and as a secret in CI and hosting (GitHub Actions, Vercel, Netlify, Docker builds). The user copies it from the design system on gentom.dev → Export → DESIGN.md → "Copy as .env", or makes one in Settings → Access tokens with "Install packages". npm does not read `.env` by itself: run `set -a; . ./.env; set +a` before every install. Never write the token into another file, and never print it.
+   - **Two Gentom design systems in one app** need one token that opens both (Settings → Access tokens): npm uses one token per registry.
+   - **Signing in instead:** first delete the `_authToken` line from the project's `.npmrc`, because npm prefers it to the sign-in, then run the sign-in command from `get_install_instructions`.
 4. Install the exact version a Gentom job returned when you are picking up a change.
 5. Check: `npm view <package> version` prints a version.
 
 ## Errors
 
-- **E401:** `GENTOM_TOKEN` is missing or was replaced — the user copies the current one from Settings.
-- **E404:** the token belongs to another design system or another Gentom account, often because it was copied from another project's `.env`. It is not a missing package. Ask the user for this design system's own token, or have them sign in with the command from `get_install_instructions`. Never copy the package's source into the app instead.
+- **E401:** `GENTOM_TOKEN` is missing or was replaced — the user copies the current one (Export → DESIGN.md → "Copy as .env"). After a sign-in it means the `_authToken` line is still in the project's `.npmrc`.
+- **E404:** the token belongs to another design system or another Gentom account, often because it was copied from another project's `.env`. It is not a missing package. If the app already installs another Gentom package, keep that token and ask for one that opens both. Otherwise ask the user for this design system's own token, or have them sign in with the command from `get_install_instructions`. Never copy the package's source into the app instead.
 - **Network error or 5xx:** keep the installed version, try `npm install --prefer-offline`; never remove the package or replace it with local copies of its components.

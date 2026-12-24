@@ -9,7 +9,7 @@ Gentom design systems are complete React + Tailwind v4 component libraries, inst
 
 ## First: is the gentom MCP server connected?
 
-Call `get_account`. If it fails with an authentication error, tell the user to run `/mcp`, pick **gentom**, choose **Authenticate** and sign in on gentom.dev, then continue. Do not invent component names while it is disconnected.
+Call `get_account`. If it fails with an authentication error, ask the user to sign in, then continue: in Claude Code run `/mcp`, pick **gentom** and choose **Authenticate**; in Cursor open Settings → MCP and click **Connect** next to gentom. Do not invent component names while it is disconnected.
 
 ## Find the design system
 
