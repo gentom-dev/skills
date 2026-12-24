@@ -23,5 +23,5 @@ Gentom packages are private and served by Gentom's registry, only to the account
 ## Errors
 
 - **E401:** `GENTOM_TOKEN` is missing or was replaced — the user copies the current one from Settings.
-- **E404:** this account cannot install this package (not theirs, or not bought).
+- **E404:** the token belongs to another design system or another Gentom account, often because it was copied from another project's `.env`. It is not a missing package. Ask the user for this design system's own token, or have them sign in with the command from `get_install_instructions`. Never copy the package's source into the app instead.
 - **Network error or 5xx:** keep the installed version, try `npm install --prefer-offline`; never remove the package or replace it with local copies of its components.
