@@ -1,0 +1,14 @@
+---
+description: How to build UI with a Gentom design system. Use when the app depends on a @gentom/ package, has a design-system/ folder from Gentom, or the user mentions Gentom, gentom.dev or a DESIGN.md.
+alwaysApply: false
+---
+
+# Building UI with Gentom
+
+- **Find the design system first.** Look in `package.json` for a `@gentom/` package, then in `design-system/` for a free one. Otherwise ask the `gentom` MCP server with `list_design_systems`. If it is not connected, the user connects it in Settings → MCP. A free design system needs no connection.
+- **Read its rules before writing UI:** `get_design_md`, or the DESIGN.md that `design-system/<name>/README.md` points to. It names the components, tokens and the page frame.
+- **Search before you write.** Look for a component with `list_components` and read it with `get_component`. Do not write a button, dialog, table or picker the system already has.
+- **Import from the package.** Never copy its source into the app and never edit `node_modules`.
+- **Something is missing or looks wrong?** Ask Gentom with `request_component` or `request_fix` instead of building a local version. These use the account's credits.
+- **Use tokens** for colour, spacing, radius and type, never raw values.
+- **Leave no working files in the app:** screenshots, option images and request JSON stay in the temporary folder.
