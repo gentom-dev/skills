@@ -1,7 +1,7 @@
 {
   "name": "gentom",
-  "version": "0.2.1",
-  "description": "Gentom design systems for Gemini CLI: build with your Gentom design system over MCP (OAuth sign-in), or set up a free Gentom design system (Siftwell, Brisora and others) with no account.",
+  "version": "0.3.0",
+  "description": "Gentom design systems for Gemini CLI: build with your Gentom design system over MCP (OAuth sign-in), or set up a free Gentom design system (Kintoley, Yelgarin and others) with no account.",
   "mcpServers": {
     "gentom": {
       "httpUrl": "https://api.gentom.dev/mcp"
@@ -9,11 +9,11 @@
   },
   "contextFileName": [
     "gemini/GENTOM.md",
-    "gemini/SIFTWELL.md",
-    "gemini/TALLYPORT.md",
-    "gemini/WRENFOLD.md",
-    "gemini/INKWIRE.md",
-    "gemini/BRISORA.md",
+    "gemini/KINTOLEY.md",
+    "gemini/TEMGADREY.md",
+    "gemini/YOMBERLEY.md",
+    "gemini/JARBAZEN.md",
+    "gemini/YELGARIN.md",
     "gemini/FELLWICK.md"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "gentom",
   "displayName": "Gentom",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Build with your Gentom design systems: find components, compose pages, request designs and changes, install the package. Signs in to gentom.dev over MCP (OAuth).",
   "author": { "name": "Gentom", "email": "team@gentom.dev" },
   "homepage": "https://gentom.dev/docs/mcp",

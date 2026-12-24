@@ -4,18 +4,18 @@ Use this file with an agent that has no Gentom plugin or extension: point the ag
 
 ## A. Free design systems (no account)
 
-To set up Siftwell, for example, in a project, fetch https://gentom.dev/free/siftwell/DESIGN.md and follow it exactly. It copies the source into `design-system/siftwell/`, adds the `@siftwell` alias, imports its `tokens.css` and installs its public dependencies. No sign-in, no token, no MCP.
+To set up Kintoley, for example, in a project, fetch https://gentom.dev/free/kintoley/DESIGN.md and follow it exactly. It copies the source into `design-system/kintoley/`, adds the `@kintoley` alias, imports its `tokens.css` and installs its public dependencies. No sign-in, no token, no MCP.
 
-After setup, for any UI work in a project that has `design-system/siftwell/`, follow [`plugins/siftwell/skills/siftwell-design-system/SKILL.md`](plugins/siftwell/skills/siftwell-design-system/SKILL.md).
+After setup, for any UI work in a project that has `design-system/kintoley/`, follow [`plugins/kintoley/skills/kintoley-design-system/SKILL.md`](plugins/kintoley/skills/kintoley-design-system/SKILL.md).
 
 Every free design system has the same setup and its own skill:
 
 <!-- free-plugins:start -->
-- Siftwell: [`plugins/siftwell/skills/siftwell-design-system/SKILL.md`](plugins/siftwell/skills/siftwell-design-system/SKILL.md), set up from https://gentom.dev/free/siftwell/DESIGN.md
-- Tallyport: [`plugins/tallyport/skills/tallyport-design-system/SKILL.md`](plugins/tallyport/skills/tallyport-design-system/SKILL.md), set up from https://gentom.dev/free/tallyport/DESIGN.md
-- Wrenfold: [`plugins/wrenfold/skills/wrenfold-design-system/SKILL.md`](plugins/wrenfold/skills/wrenfold-design-system/SKILL.md), set up from https://gentom.dev/free/wrenfold/DESIGN.md
-- Inkwire: [`plugins/inkwire/skills/inkwire-design-system/SKILL.md`](plugins/inkwire/skills/inkwire-design-system/SKILL.md), set up from https://gentom.dev/free/inkwire/DESIGN.md
-- Brisora: [`plugins/brisora/skills/brisora-design-system/SKILL.md`](plugins/brisora/skills/brisora-design-system/SKILL.md), set up from https://gentom.dev/free/brisora/DESIGN.md
+- Kintoley: [`plugins/kintoley/skills/kintoley-design-system/SKILL.md`](plugins/kintoley/skills/kintoley-design-system/SKILL.md), set up from https://gentom.dev/free/kintoley/DESIGN.md
+- Temgadrey: [`plugins/temgadrey/skills/temgadrey-design-system/SKILL.md`](plugins/temgadrey/skills/temgadrey-design-system/SKILL.md), set up from https://gentom.dev/free/temgadrey/DESIGN.md
+- Yomberley: [`plugins/yomberley/skills/yomberley-design-system/SKILL.md`](plugins/yomberley/skills/yomberley-design-system/SKILL.md), set up from https://gentom.dev/free/yomberley/DESIGN.md
+- Jarbazen: [`plugins/jarbazen/skills/jarbazen-design-system/SKILL.md`](plugins/jarbazen/skills/jarbazen-design-system/SKILL.md), set up from https://gentom.dev/free/jarbazen/DESIGN.md
+- Yelgarin: [`plugins/yelgarin/skills/yelgarin-design-system/SKILL.md`](plugins/yelgarin/skills/yelgarin-design-system/SKILL.md), set up from https://gentom.dev/free/yelgarin/DESIGN.md
 - Fellwick: [`plugins/fellwick/skills/fellwick-design-system/SKILL.md`](plugins/fellwick/skills/fellwick-design-system/SKILL.md), set up from https://gentom.dev/free/fellwick/DESIGN.md
 <!-- free-plugins:end -->
 

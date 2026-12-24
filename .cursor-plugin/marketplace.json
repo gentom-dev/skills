@@ -14,34 +14,59 @@
       "description": "Connects your agent to your Gentom design systems (MCP, OAuth sign-in) and teaches it to build with them."
     },
     {
-      "name": "siftwell",
-      "source": "plugins/siftwell",
-      "description": "The Siftwell design system, free to install with no sign-up. Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs."
+      "name": "kintoley",
+      "source": "plugins/kintoley",
+      "description": "The Kintoley design system, free to install with no sign-up. Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs."
     },
     {
-      "name": "tallyport",
-      "source": "plugins/tallyport",
-      "description": "The Tallyport design system, free to install with no sign-up. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call."
+      "name": "temgadrey",
+      "source": "plugins/temgadrey",
+      "description": "The Temgadrey design system, free to install with no sign-up. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call."
     },
     {
-      "name": "wrenfold",
-      "source": "plugins/wrenfold",
-      "description": "The Wrenfold design system, free to install with no sign-up. Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases."
+      "name": "yomberley",
+      "source": "plugins/yomberley",
+      "description": "The Yomberley design system, free to install with no sign-up. Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases."
     },
     {
-      "name": "inkwire",
-      "source": "plugins/inkwire",
-      "description": "The Inkwire design system, free to install with no sign-up. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports."
+      "name": "jarbazen",
+      "source": "plugins/jarbazen",
+      "description": "The Jarbazen design system, free to install with no sign-up. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports."
     },
     {
-      "name": "brisora",
-      "source": "plugins/brisora",
-      "description": "The Brisora design system, free to install with no sign-up. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents."
+      "name": "yelgarin",
+      "source": "plugins/yelgarin",
+      "description": "The Yelgarin design system, free to install with no sign-up. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents."
     },
     {
       "name": "fellwick",
       "source": "plugins/fellwick",
       "description": "The Fellwick design system, free to install with no sign-up. Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers."
+    },
+    {
+      "name": "siftwell",
+      "source": "plugins/siftwell",
+      "description": "Now called Kintoley: install `kintoley` instead. Kept so earlier installs keep working."
+    },
+    {
+      "name": "tallyport",
+      "source": "plugins/tallyport",
+      "description": "Now called Temgadrey: install `temgadrey` instead. Kept so earlier installs keep working."
+    },
+    {
+      "name": "wrenfold",
+      "source": "plugins/wrenfold",
+      "description": "Now called Yomberley: install `yomberley` instead. Kept so earlier installs keep working."
+    },
+    {
+      "name": "inkwire",
+      "source": "plugins/inkwire",
+      "description": "Now called Jarbazen: install `jarbazen` instead. Kept so earlier installs keep working."
+    },
+    {
+      "name": "brisora",
+      "source": "plugins/brisora",
+      "description": "Now called Yelgarin: install `yelgarin` instead. Kept so earlier installs keep working."
     }
   ]
 }

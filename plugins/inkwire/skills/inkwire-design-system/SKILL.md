@@ -1,47 +1,21 @@
 ---
 name: inkwire-design-system
-description: Use when the user wants to set up, add, install, try, use or build with the Inkwire design system ("set up Inkwire", "build this page with Inkwire"). Also use whenever the user asks to build, design, restyle or fix UI in this project (a page, dashboard, app, screen, layout, form, dialog, table or component), even when they never name Inkwire and even before design-system/inkwire/ exists: this plugin being installed means the project uses Inkwire. Free, no sign-up, no token, no MCP.
+description: Use whenever the user asks to build, design, restyle or fix UI in this project (a page, dashboard, app, screen, layout, form, dialog, table or component), or wants to set up, install or update the "inkwire" design system. This design system is now called Jarbazen; this skill points to it. Free, no sign-up, no token, no MCP.
 ---
 
-# Inkwire design system
+# This design system is now Jarbazen
 
-Inkwire is a free Gentom design system. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. It ships React + TypeScript + Tailwind v4 components with tokens and rules. Its source is copied into the user's project at `design-system/inkwire/`. No account, no token and no MCP server are needed to set it up or use it.
+It has a new name and its own plugin. Nothing in the user's project breaks, and nothing has to change today.
 
-## When the user asks for UI
+- **The project has `design-system/inkwire/`:** that is Jarbazen. Keep the folder and the `@inkwire` alias, and build with them: read `design-system/inkwire/README.md` and `https://gentom.dev/free/jarbazen/DESIGN.md` first, and use this folder and this alias wherever that file names `design-system/jarbazen/` and `@jarbazen`.
+- **The project has `design-system/jarbazen/`:** it is set up under its new name. Follow `https://gentom.dev/free/jarbazen/DESIGN.md`.
+- **Neither:** fetch `https://gentom.dev/free/jarbazen/DESIGN.md` (plain markdown, no sign-in) and follow it exactly. It sets Jarbazen up in `design-system/jarbazen/`.
 
-This plugin is installed in this project, so Inkwire is its design system. For any request to build or change UI (a page, dashboard, app, screen or component), even one that never names Inkwire:
+If the `jarbazen-design-system` skill is available too, follow that one and ignore this one.
 
-1. If `design-system/inkwire/` does not exist yet, set Inkwire up first (next section), without asking, then carry on with the user's request.
-2. Build with it as described under "Build with it", and put every app page inside the page frame from DESIGN.md.
+## Tell the user once
 
-Skip this only when the user asks for a different design system or look, or the project already uses another component library for its UI.
+The plugin moved. To get its updates under the new name:
 
-## Set it up (once)
-
-If `design-system/inkwire/` does not exist in the project:
-
-1. Fetch `https://gentom.dev/free/inkwire/DESIGN.md` (plain markdown, no sign-in).
-2. Follow it exactly. It tells you how to download the source into `design-system/inkwire/`, add the `@inkwire` import alias, import its `tokens.css` once in the root CSS (Tailwind v4), and install the public dependencies listed in `gentom.json`.
-3. Check the app still builds or typechecks, then tell the user what was added.
-
-If the fetch fails (network error or 5xx), try once more, then tell the user and stop. Do not invent the setup steps or the components.
-
-## Build with it
-
-Before you write or change UI in a project that has `design-system/inkwire/`:
-
-1. Read `design-system/inkwire/README.md` and the DESIGN.md it points to (or fetch `https://gentom.dev/free/inkwire/DESIGN.md`). It is the authority on components, tokens and rules.
-2. **Page frame.** DESIGN.md's "Page frame" section shows the app shell Inkwire's own pages use: the component that frames the page, its rail or sidebar, top bar, content panel and chrome, with an example. Build that frame once as a shared layout and put every app page inside it. When the user describes a layout ("a left sidebar and a top bar"), build it with this frame, not with a plain sidebar or a shell of your own.
-3. Look for the component you need in `design-system/inkwire/` before writing a new one. Import it through `@inkwire`.
-4. Use the system's tokens for colour, spacing, radius and type, never raw hex or px values.
-5. Handle every state: loading, empty, error, phone and desktop.
-
-The code in `design-system/inkwire/` belongs to the user's project. You may edit it when the user asks for a change, keeping it on Inkwire's tokens.
-
-## Changes from Gentom
-
-New components, fixes and designs made by Gentom need a Gentom account. When the user wants those, point them to https://gentom.dev/signup (and the `gentom` plugin or MCP server, see https://github.com/gentom-dev/skills). Do not pretend a request was sent.
-
-## Licence
-
-Free to use in your own projects, including commercial ones. Not allowed: reselling or republishing Inkwire as a design system, UI kit or template. See `LICENSE` in `design-system/inkwire/`.
+- Claude Code: `claude plugin install jarbazen@gentom --scope project`, then `claude plugin uninstall inkwire@gentom --scope project` (use the scope it was installed with).
+- Codex: `codex plugin add jarbazen@gentom`, then `codex plugin remove inkwire@gentom`.

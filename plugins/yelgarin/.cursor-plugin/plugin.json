@@ -1,0 +1,23 @@
+{
+  "name": "yelgarin",
+  "displayName": "Yelgarin",
+  "version": "0.3.0",
+  "description": "Set up and build with Yelgarin, a free Gentom design system. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. No sign-up, no token, no MCP: the source is copied into design-system/yelgarin/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/yelgarin/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "skills": "./skills/"
+}
