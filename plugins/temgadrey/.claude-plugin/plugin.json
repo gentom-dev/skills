@@ -1,0 +1,23 @@
+{
+  "name": "temgadrey",
+  "version": "0.3.0",
+  "description": "Set up and build with Temgadrey, a free Gentom design system. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call. No sign-up, no token, no MCP: the source is copied into design-system/temgadrey/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev",
+    "url": "https://gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/temgadrey/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "privacyPolicyUrl": "https://gentom.dev/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

@@ -1,13 +1,13 @@
 {
   "name": "brisora",
-  "displayName": "Brisora",
-  "version": "0.2.0",
-  "description": "Set up and build with Brisora, a free Gentom design system. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. No sign-up, no token, no MCP: the source is copied into design-system/brisora/ in your project.",
+  "displayName": "Yelgarin (earlier name)",
+  "version": "0.3.0",
+  "description": "Now called Yelgarin: install `yelgarin` instead. Kept so earlier installs keep working.",
   "author": {
     "name": "Gentom",
     "email": "team@gentom.dev"
   },
-  "homepage": "https://gentom.dev/free/brisora/DESIGN.md",
+  "homepage": "https://gentom.dev/free/yelgarin/DESIGN.md",
   "repository": "https://github.com/gentom-dev/skills",
   "license": "MIT",
   "logo": ".claude-plugin/icon.png",

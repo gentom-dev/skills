@@ -17,11 +17,88 @@
       "category": "Design"
     },
     {
+      "name": "kintoley",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kintoley"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "temgadrey",
+      "source": {
+        "source": "local",
+        "path": "./plugins/temgadrey"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "yomberley",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yomberley"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "jarbazen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jarbazen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "yelgarin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yelgarin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "fellwick",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fellwick"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
       "name": "siftwell",
       "source": {
         "source": "local",
         "path": "./plugins/siftwell"
-      }
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
     },
     {
       "name": "tallyport",
@@ -64,18 +141,6 @@
       "source": {
         "source": "local",
         "path": "./plugins/brisora"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
-      "name": "fellwick",
-      "source": {
-        "source": "local",
-        "path": "./plugins/fellwick"
       },
       "policy": {
         "installation": "AVAILABLE",
