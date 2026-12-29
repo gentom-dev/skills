@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// Creates the one-command plugin for a free Gentom design system, from Corvane's.
+// Creates the one-command plugin for a free Gentom design system, from scripts/free-plugin-template
+// (each file ends in .tmpl, so no agent takes the template for a skill of its own).
 //
 //   node scripts/new-free-plugin.mjs <slug> "<Name>" "<description>" [--former <old slug>]
 //
-// - copies plugins/corvane to plugins/<slug>, renaming Corvane -> <Name>
+// - copies the template to plugins/<slug>, renaming Corvane, the template's name, -> <Name>
 // - puts <description> in the plugin manifests (Claude Code, Agent Plugins, Cursor)
 // - adds the plugin to .claude-plugin, .agents/plugins and .cursor-plugin marketplaces
 // - adds gemini/<SLUG>.md and lists it in gemini-extension.json
@@ -38,12 +39,13 @@ function fail(message) {
 if (!slug || !name || !rawDescription) fail('Missing arguments.');
 if (!/^[a-z][a-z0-9-]*$/.test(slug)) fail(`Slug "${slug}" must be lowercase letters, digits and dashes.`);
 if (formerAt >= 0 && (!former || !fs.existsSync(path.join(root, 'plugins', former)))) fail(`--former needs the slug of an existing plugin.`);
-if (slug === 'corvane' || slug === 'gentom') fail(`"${slug}" is the template or the main plugin.`);
+if (slug === 'corvane' || slug === 'gentom') fail(`"${slug}" is an earlier name or the main plugin.`);
 
 const description = rawDescription.trim().replace(/\s+/g, ' ').replace(/([^.])$/, '$1.');
 const TEMPLATE = 'corvane';
 const TEMPLATE_NAME = 'Corvane';
-const templateDir = path.join(root, 'plugins', TEMPLATE);
+const templateDir = path.join(root, 'scripts', 'free-plugin-template');
+const GEMINI_TEMPLATE = 'gemini.md.tmpl';
 const pluginDir = path.join(root, 'plugins', slug);
 const UPPER = slug.toUpperCase().replace(/-/g, '_');
 
@@ -61,9 +63,10 @@ function copyDir(from, to) {
   fs.mkdirSync(to, { recursive: true });
   for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
     const src = path.join(from, entry.name);
-    const dest = path.join(to, rename(entry.name));
+    if (entry.name === GEMINI_TEMPLATE) continue;
+    const dest = path.join(to, rename(entry.name).replace(/\.tmpl$/, ''));
     if (entry.isDirectory()) copyDir(src, dest);
-    else if (/\.(json|md)$/.test(entry.name)) fs.writeFileSync(dest, rename(fs.readFileSync(src, 'utf8')));
+    else if (/\.(json|md)(\.tmpl)?$/.test(entry.name)) fs.writeFileSync(dest, rename(fs.readFileSync(src, 'utf8')));
     else fs.copyFileSync(src, dest);
   }
 }
@@ -150,7 +153,7 @@ function upsert(list, entry, formerEntry) {
 }
 
 // 5. Gemini CLI context.
-write(`gemini/${UPPER}.md`, rename(read(`gemini/${TEMPLATE.toUpperCase()}.md`)));
+write(`gemini/${UPPER}.md`, rename(read(`scripts/free-plugin-template/${GEMINI_TEMPLATE}`)));
 {
   const rel = 'gemini-extension.json';
   const json = readJson(rel);

@@ -4,7 +4,7 @@ Give your coding agent a complete design system to build with. This repository c
 
 There are two ways in:
 
-- **(A) Free design systems, no account.** Six Gentom design systems are free: Kintoley, Yelgarin, Fellwick, Jarbazen, Yomberley and Temgadrey. The one you pick is copied into `design-system/<slug>/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
+- **(A) Free design systems, no account.** Twenty Gentom design systems are free, most of them for the dashboards and consoles developers build: Kintoley, Umloquin, Quenviset, Halgalyn, Ordowen, Verligow, Temgadrey, Selliley, Lorneray, Pilaston, Jorashaw, Tarnhold, Salukell, Ralbaton, Neldoford, Daristead, Averener, Yomberley, Jarbazen and Fellwick. The one you pick is copied into `design-system/<slug>/` in your project, and your agent can edit it like your own code. No sign-up, no token, no MCP.
 - **(B) Gentom, signed in.** The MCP server `https://api.gentom.dev/mcp` (Streamable HTTP, OAuth sign-in on gentom.dev) plus the skills in `skills/`. Sign up at [gentom.dev/signup](https://gentom.dev/signup).
 
 ### Free design systems, one plugin each
@@ -15,16 +15,32 @@ Each free design system also has its own one-command plugin. In Claude Code, for
 | --- | --- | --- | --- |
 <!-- free-plugins:start -->
 | Kintoley | Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs. | `kintoley@gentom` | [DESIGN.md](https://gentom.dev/free/kintoley/DESIGN.md) |
+| Umloquin | Warm, chart-first design system for AI model consoles: requests, latency, tokens, spend and API keys. | `umloquin@gentom` | [DESIGN.md](https://gentom.dev/free/umloquin/DESIGN.md) |
+| Quenviset | Purple, precise design system for database consoles: branches, slow queries, storage, backups and spending limits. | `quenviset@gentom` | [DESIGN.md](https://gentom.dev/free/quenviset/DESIGN.md) |
+| Halgalyn | Lively design system for running services: a live service map, logs, replicas, health and monthly budget. | `halgalyn@gentom` | [DESIGN.md](https://gentom.dev/free/halgalyn/DESIGN.md) |
+| Ordowen | Dashboard-first design system for AI quality: traces, scores, experiments, heatmaps and cost. | `ordowen@gentom` | [DESIGN.md](https://gentom.dev/free/ordowen/DESIGN.md) |
+| Verligow | Clear, editorial design system for email infrastructure: sending, delivery events, bounces, domains and logs. | `verligow@gentom` | [DESIGN.md](https://gentom.dev/free/verligow/DESIGN.md) |
 | Temgadrey | Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call. | `temgadrey@gentom` | [DESIGN.md](https://gentom.dev/free/temgadrey/DESIGN.md) |
+| Selliley | Crisp, monochrome design system for deploy and hosting dashboards: projects, deployments, build logs, domains and usage. | `selliley@gentom` | [DESIGN.md](https://gentom.dev/free/selliley/DESIGN.md) |
+| Lorneray | Deep green design system for data pipelines: a timeline of runs, schedules, retries and data freshness. | `lorneray@gentom` | [DESIGN.md](https://gentom.dev/free/lorneray/DESIGN.md) |
+| Pilaston | Compact design system for API workspaces: requests, responses, collections, test runs and monitors. | `pilaston@gentom` | [DESIGN.md](https://gentom.dev/free/pilaston/DESIGN.md) |
+| Jorashaw | Fast, keyboard-friendly design system for issue tracking: inbox, issues, cycles, projects and roadmaps. | `jorashaw@gentom` | [DESIGN.md](https://gentom.dev/free/jorashaw/DESIGN.md) |
+| Tarnhold | Dense, focused design system for data warehouses: a SQL worksheet, results, query history and compute cost. | `tarnhold@gentom` | [DESIGN.md](https://gentom.dev/free/tarnhold/DESIGN.md) |
+| Salukell | Trust-building design system for sign-in and user management: users, sessions, blocked attempts and security rules. | `salukell@gentom` | [DESIGN.md](https://gentom.dev/free/salukell/DESIGN.md) |
+| Ralbaton | Clean design system for product analytics: funnels, retention, boards, segments and reports. | `ralbaton@gentom` | [DESIGN.md](https://gentom.dev/free/ralbaton/DESIGN.md) |
+| Neldoford | Calm, precise design system for workflow automation: canvases, run history, connections and usage. | `neldoford@gentom` | [DESIGN.md](https://gentom.dev/free/neldoford/DESIGN.md) |
+| Daristead | Structured design system for security compliance: controls, tests, evidence and audit readiness. | `daristead@gentom` | [DESIGN.md](https://gentom.dev/free/daristead/DESIGN.md) |
+| Averener | Bold design system for support analytics: tickets, response times, backlog, satisfaction and agents. | `averener@gentom` | [DESIGN.md](https://gentom.dev/free/averener/DESIGN.md) |
 | Yomberley | Bright, structured design system for product feedback and roadmap tools: insight inboxes, scored feature tables, roadmap boards and releases. | `yomberley@gentom` | [DESIGN.md](https://gentom.dev/free/yomberley/DESIGN.md) |
 | Jarbazen | Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports. | `jarbazen@gentom` | [DESIGN.md](https://gentom.dev/free/jarbazen/DESIGN.md) |
-| Yelgarin | Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents. | `yelgarin@gentom` | [DESIGN.md](https://gentom.dev/free/yelgarin/DESIGN.md) |
 | Fellwick | Calm, data-dense design system for hiring tools: candidate pipelines, job openings, interviews and offers. | `fellwick@gentom` | [DESIGN.md](https://gentom.dev/free/fellwick/DESIGN.md) |
 <!-- free-plugins:end -->
 
 New ones are added with `node scripts/new-free-plugin.mjs <slug> "<Name>" "<description>"`.
 
-**Renamed in December 2026.** Five of them had other names before. The earlier plugins (`plugins/siftwell`, `plugins/tallyport`, `plugins/wrenfold`, `plugins/inkwire`, `plugins/brisora`) stay installable and keep working; each one only points to the new plugin. Addresses with an earlier name (`https://gentom.dev/free/<earlier name>/DESIGN.md`) still answer, and a project that is already set up keeps its folder and its alias. A rename is made with `--former <old slug>`; see the script.
+**Renamed in December 2026.** Some of them had other names before. The earlier plugins (`plugins/siftwell`, `plugins/tallyport`, `plugins/wrenfold`, `plugins/inkwire`, `plugins/corvane`) stay installable and keep working; each one only points to the new plugin. Addresses with an earlier name (`https://gentom.dev/free/<earlier name>/DESIGN.md`) still answer, and a project that is already set up keeps its folder and its alias. A rename is made with `--former <old slug>`; see the script.
+
+**No longer free.** Yelgarin left the free set in December 2026. Its plugin (and `plugins/brisora`, its earlier name) stays for projects that already have the source: that copy is yours to keep and build with.
 
 Any agent can do (A) with one line:
 
@@ -186,7 +202,7 @@ Skills: `npx skills add gentom-dev/skills -a zed` (Zed reads `.agents/skills/` a
 | `.agents/plugins/marketplace.json` | Codex marketplace |
 | `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json` | Cursor marketplace and plugin |
 | `gemini-extension.json`, `gemini/GENTOM.md`, `gemini/<NAME>.md` | Gemini CLI extension and its context files |
-| `plugins/<slug>/` | One free plugin per free design system, made from `plugins/corvane/` by `scripts/new-free-plugin.mjs` (`plugins/corvane/` and `gemini/CORVANE.md` are only the template: Corvane is no longer free and is not listed in the marketplaces or the Gemini extension) (Claude, Cursor and Agent Plugins manifests, one skill) |
+| `plugins/<slug>/` | One free plugin per free design system, made from `scripts/free-plugin-template/` by `scripts/new-free-plugin.mjs` (Claude, Cursor and Agent Plugins manifests, one skill) |
 | `AGENTS.md` | Plain instructions any agent can follow |
 
 The skill text lives once, in `skills/*/SKILL.md` and `plugins/*/skills/*/SKILL.md`. Every manifest points at those files.

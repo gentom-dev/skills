@@ -1,13 +1,13 @@
 {
   "name": "corvane",
-  "version": "0.2.0",
-  "description": "Set up and build with Corvane, a free Gentom design system. No sign-up, no token, no MCP: the source is copied into design-system/corvane/ in your project.",
+  "version": "0.3.0",
+  "description": "Now called Selliley: install `selliley` instead. Kept so earlier installs keep working.",
   "author": {
     "name": "Gentom",
     "email": "team@gentom.dev",
     "url": "https://gentom.dev"
   },
-  "homepage": "https://gentom.dev/free/corvane/DESIGN.md",
+  "homepage": "https://gentom.dev/free/selliley/DESIGN.md",
   "repository": "https://github.com/gentom-dev/skills",
   "license": "MIT",
   "keywords": [

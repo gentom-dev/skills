@@ -1,0 +1,23 @@
+{
+  "name": "ralbaton",
+  "version": "0.3.0",
+  "description": "Set up and build with Ralbaton, a free Gentom design system. Clean design system for product analytics: funnels, retention, boards, segments and reports. No sign-up, no token, no MCP: the source is copied into design-system/ralbaton/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev",
+    "url": "https://gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/ralbaton/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "privacyPolicyUrl": "https://gentom.dev/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

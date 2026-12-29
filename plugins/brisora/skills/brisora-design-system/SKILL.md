@@ -1,21 +1,22 @@
 ---
 name: brisora-design-system
-description: Use whenever the user asks to build, design, restyle or fix UI in this project (a page, dashboard, app, screen, layout, form, dialog, table or component), or wants to set up, install or update the "brisora" design system. This design system is now called Yelgarin; this skill points to it. Free, no sign-up, no token, no MCP.
+description: Use when a project already has the Yelgarin design system (a design-system/yelgarin/ or design-system/brisora/ folder) and the user asks to build, design, restyle or fix UI in it, or when the user asks to set up "brisora". Yelgarin left Gentom's free set; a project that has its source keeps it.
 ---
 
-# This design system is now Yelgarin
+# Yelgarin design system
 
-It has a new name and its own plugin. Nothing in the user's project breaks, and nothing has to change today.
+Yelgarin (earlier name: Brisora) is no longer one of Gentom's free design systems. A project that already has its source keeps it, and nothing in it stops working.
 
-- **The project has `design-system/brisora/`:** that is Yelgarin. Keep the folder and the `@brisora` alias, and build with them: read `design-system/brisora/README.md` and `https://gentom.dev/free/yelgarin/DESIGN.md` first, and use this folder and this alias wherever that file names `design-system/yelgarin/` and `@yelgarin`.
-- **The project has `design-system/yelgarin/`:** it is set up under its new name. Follow `https://gentom.dev/free/yelgarin/DESIGN.md`.
-- **Neither:** fetch `https://gentom.dev/free/yelgarin/DESIGN.md` (plain markdown, no sign-in) and follow it exactly. It sets Yelgarin up in `design-system/yelgarin/`.
+## The project has `design-system/yelgarin/` or `design-system/brisora/`
 
-If the `yelgarin-design-system` skill is available too, follow that one and ignore this one.
+That is Yelgarin. Build with that folder and its import alias (`@yelgarin` or `@brisora`):
 
-## Tell the user once
+1. Read its `README.md` and `gentom.json`, then the components you need.
+2. Look for a component there before writing a new one. Use its tokens for colour, spacing, radius and type, never raw values.
+3. Handle every state: loading, empty, error, phone and desktop.
 
-The plugin moved. To get its updates under the new name:
+Do not download it again and do not remove it.
 
-- Claude Code: `claude plugin install yelgarin@gentom --scope project`, then `claude plugin uninstall brisora@gentom --scope project` (use the scope it was installed with).
-- Codex: `codex plugin add yelgarin@gentom`, then `codex plugin remove brisora@gentom`.
+## The project has neither folder
+
+Do not set Yelgarin up: its free download is gone. Tell the user, and offer one of the design systems that are free now. The list is at https://gentom.dev/free, and `https://api.gentom.dev/v1/free/design-systems` answers with it as JSON. Set the chosen one up by following `https://gentom.dev/free/<slug>/DESIGN.md`.

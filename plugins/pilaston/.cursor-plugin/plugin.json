@@ -1,0 +1,23 @@
+{
+  "name": "pilaston",
+  "displayName": "Pilaston",
+  "version": "0.3.0",
+  "description": "Set up and build with Pilaston, a free Gentom design system. Compact design system for API workspaces: requests, responses, collections, test runs and monitors. No sign-up, no token, no MCP: the source is copied into design-system/pilaston/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/pilaston/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "skills": "./skills/"
+}
