@@ -1,6 +1,6 @@
 ---
 name: yelgarin-design-system
-description: Use when a project already has the Yelgarin design system (a design-system/yelgarin/ or design-system/brisora/ folder) and the user asks to build, design, restyle or fix UI in it, or when the user asks to set up "yelgarin". Yelgarin left Gentom's free set; a project that has its source keeps it.
+description: Use whenever the user asks to build, design, restyle or fix UI in this project (a page, dashboard, app, screen, layout, form, dialog, table or component) and it already has the Yelgarin design system (a design-system/yelgarin/ or design-system/brisora/ folder), or when the user asks to set up "yelgarin". Yelgarin left the free set of Gentom; a project that has its source keeps it.
 ---
 
 # Yelgarin design system
