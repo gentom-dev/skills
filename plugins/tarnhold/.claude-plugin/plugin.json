@@ -1,0 +1,23 @@
+{
+  "name": "tarnhold",
+  "version": "0.3.0",
+  "description": "Set up and build with Tarnhold, a free Gentom design system. Dense, focused design system for data warehouses: a SQL worksheet, results, query history and compute cost. No sign-up, no token, no MCP: the source is copied into design-system/tarnhold/ in your project.",
+  "author": {
+    "name": "Gentom",
+    "email": "team@gentom.dev",
+    "url": "https://gentom.dev"
+  },
+  "homepage": "https://gentom.dev/free/tarnhold/DESIGN.md",
+  "repository": "https://github.com/gentom-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "react",
+    "tailwind",
+    "ui",
+    "components",
+    "free"
+  ],
+  "privacyPolicyUrl": "https://gentom.dev/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

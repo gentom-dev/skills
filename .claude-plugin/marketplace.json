@@ -18,9 +18,84 @@
       "description": "The Kintoley design system, free to install with no sign-up. Clean, developer-first design system for API consoles: run builders, job tables, code viewers, keys, usage and logs."
     },
     {
+      "name": "umloquin",
+      "source": "./plugins/umloquin",
+      "description": "The Umloquin design system, free to install with no sign-up. Warm, chart-first design system for AI model consoles: requests, latency, tokens, spend and API keys."
+    },
+    {
+      "name": "quenviset",
+      "source": "./plugins/quenviset",
+      "description": "The Quenviset design system, free to install with no sign-up. Purple, precise design system for database consoles: branches, slow queries, storage, backups and spending limits."
+    },
+    {
+      "name": "halgalyn",
+      "source": "./plugins/halgalyn",
+      "description": "The Halgalyn design system, free to install with no sign-up. Lively design system for running services: a live service map, logs, replicas, health and monthly budget."
+    },
+    {
+      "name": "ordowen",
+      "source": "./plugins/ordowen",
+      "description": "The Ordowen design system, free to install with no sign-up. Dashboard-first design system for AI quality: traces, scores, experiments, heatmaps and cost."
+    },
+    {
+      "name": "verligow",
+      "source": "./plugins/verligow",
+      "description": "The Verligow design system, free to install with no sign-up. Clear, editorial design system for email infrastructure: sending, delivery events, bounces, domains and logs."
+    },
+    {
       "name": "temgadrey",
       "source": "./plugins/temgadrey",
       "description": "The Temgadrey design system, free to install with no sign-up. Clean, data-dense design system for observability consoles: log tables, metric dashboards, monitors, incidents and on-call."
+    },
+    {
+      "name": "selliley",
+      "source": "./plugins/selliley",
+      "description": "The Selliley design system, free to install with no sign-up. Crisp, monochrome design system for deploy and hosting dashboards: projects, deployments, build logs, domains and usage."
+    },
+    {
+      "name": "lorneray",
+      "source": "./plugins/lorneray",
+      "description": "The Lorneray design system, free to install with no sign-up. Deep green design system for data pipelines: a timeline of runs, schedules, retries and data freshness."
+    },
+    {
+      "name": "pilaston",
+      "source": "./plugins/pilaston",
+      "description": "The Pilaston design system, free to install with no sign-up. Compact design system for API workspaces: requests, responses, collections, test runs and monitors."
+    },
+    {
+      "name": "jorashaw",
+      "source": "./plugins/jorashaw",
+      "description": "The Jorashaw design system, free to install with no sign-up. Fast, keyboard-friendly design system for issue tracking: inbox, issues, cycles, projects and roadmaps."
+    },
+    {
+      "name": "tarnhold",
+      "source": "./plugins/tarnhold",
+      "description": "The Tarnhold design system, free to install with no sign-up. Dense, focused design system for data warehouses: a SQL worksheet, results, query history and compute cost."
+    },
+    {
+      "name": "salukell",
+      "source": "./plugins/salukell",
+      "description": "The Salukell design system, free to install with no sign-up. Trust-building design system for sign-in and user management: users, sessions, blocked attempts and security rules."
+    },
+    {
+      "name": "ralbaton",
+      "source": "./plugins/ralbaton",
+      "description": "The Ralbaton design system, free to install with no sign-up. Clean design system for product analytics: funnels, retention, boards, segments and reports."
+    },
+    {
+      "name": "neldoford",
+      "source": "./plugins/neldoford",
+      "description": "The Neldoford design system, free to install with no sign-up. Calm, precise design system for workflow automation: canvases, run history, connections and usage."
+    },
+    {
+      "name": "daristead",
+      "source": "./plugins/daristead",
+      "description": "The Daristead design system, free to install with no sign-up. Structured design system for security compliance: controls, tests, evidence and audit readiness."
+    },
+    {
+      "name": "averener",
+      "source": "./plugins/averener",
+      "description": "The Averener design system, free to install with no sign-up. Bold design system for support analytics: tickets, response times, backlog, satisfaction and agents."
     },
     {
       "name": "yomberley",
@@ -31,11 +106,6 @@
       "name": "jarbazen",
       "source": "./plugins/jarbazen",
       "description": "The Jarbazen design system, free to install with no sign-up. Friendly, focused design system for customer support apps: shared inboxes, conversation threads, help-center articles and reports."
-    },
-    {
-      "name": "yelgarin",
-      "source": "./plugins/yelgarin",
-      "description": "The Yelgarin design system, free to install with no sign-up. Warm design system for email marketing and customer-facing SaaS: campaigns, an email editor, audiences and reports, with near-black pill buttons and lavender accents."
     },
     {
       "name": "fellwick",
@@ -65,7 +135,17 @@
     {
       "name": "brisora",
       "source": "./plugins/brisora",
-      "description": "Now called Yelgarin: install `yelgarin` instead. Kept so earlier installs keep working."
+      "description": "Now called Yelgarin. No longer free since December 2026. Kept so projects that already have Yelgarin keep working."
+    },
+    {
+      "name": "corvane",
+      "source": "./plugins/corvane",
+      "description": "Now called Selliley: install `selliley` instead. Kept so earlier installs keep working."
+    },
+    {
+      "name": "yelgarin",
+      "source": "./plugins/yelgarin",
+      "description": "No longer free since December 2026. Kept so projects that already have Yelgarin keep working."
     }
   ]
 }

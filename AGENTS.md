@@ -12,10 +12,24 @@ Every free design system has the same setup and its own skill:
 
 <!-- free-plugins:start -->
 - Kintoley: [`plugins/kintoley/skills/kintoley-design-system/SKILL.md`](plugins/kintoley/skills/kintoley-design-system/SKILL.md), set up from https://gentom.dev/free/kintoley/DESIGN.md
+- Umloquin: [`plugins/umloquin/skills/umloquin-design-system/SKILL.md`](plugins/umloquin/skills/umloquin-design-system/SKILL.md), set up from https://gentom.dev/free/umloquin/DESIGN.md
+- Quenviset: [`plugins/quenviset/skills/quenviset-design-system/SKILL.md`](plugins/quenviset/skills/quenviset-design-system/SKILL.md), set up from https://gentom.dev/free/quenviset/DESIGN.md
+- Halgalyn: [`plugins/halgalyn/skills/halgalyn-design-system/SKILL.md`](plugins/halgalyn/skills/halgalyn-design-system/SKILL.md), set up from https://gentom.dev/free/halgalyn/DESIGN.md
+- Ordowen: [`plugins/ordowen/skills/ordowen-design-system/SKILL.md`](plugins/ordowen/skills/ordowen-design-system/SKILL.md), set up from https://gentom.dev/free/ordowen/DESIGN.md
+- Verligow: [`plugins/verligow/skills/verligow-design-system/SKILL.md`](plugins/verligow/skills/verligow-design-system/SKILL.md), set up from https://gentom.dev/free/verligow/DESIGN.md
 - Temgadrey: [`plugins/temgadrey/skills/temgadrey-design-system/SKILL.md`](plugins/temgadrey/skills/temgadrey-design-system/SKILL.md), set up from https://gentom.dev/free/temgadrey/DESIGN.md
+- Selliley: [`plugins/selliley/skills/selliley-design-system/SKILL.md`](plugins/selliley/skills/selliley-design-system/SKILL.md), set up from https://gentom.dev/free/selliley/DESIGN.md
+- Lorneray: [`plugins/lorneray/skills/lorneray-design-system/SKILL.md`](plugins/lorneray/skills/lorneray-design-system/SKILL.md), set up from https://gentom.dev/free/lorneray/DESIGN.md
+- Pilaston: [`plugins/pilaston/skills/pilaston-design-system/SKILL.md`](plugins/pilaston/skills/pilaston-design-system/SKILL.md), set up from https://gentom.dev/free/pilaston/DESIGN.md
+- Jorashaw: [`plugins/jorashaw/skills/jorashaw-design-system/SKILL.md`](plugins/jorashaw/skills/jorashaw-design-system/SKILL.md), set up from https://gentom.dev/free/jorashaw/DESIGN.md
+- Tarnhold: [`plugins/tarnhold/skills/tarnhold-design-system/SKILL.md`](plugins/tarnhold/skills/tarnhold-design-system/SKILL.md), set up from https://gentom.dev/free/tarnhold/DESIGN.md
+- Salukell: [`plugins/salukell/skills/salukell-design-system/SKILL.md`](plugins/salukell/skills/salukell-design-system/SKILL.md), set up from https://gentom.dev/free/salukell/DESIGN.md
+- Ralbaton: [`plugins/ralbaton/skills/ralbaton-design-system/SKILL.md`](plugins/ralbaton/skills/ralbaton-design-system/SKILL.md), set up from https://gentom.dev/free/ralbaton/DESIGN.md
+- Neldoford: [`plugins/neldoford/skills/neldoford-design-system/SKILL.md`](plugins/neldoford/skills/neldoford-design-system/SKILL.md), set up from https://gentom.dev/free/neldoford/DESIGN.md
+- Daristead: [`plugins/daristead/skills/daristead-design-system/SKILL.md`](plugins/daristead/skills/daristead-design-system/SKILL.md), set up from https://gentom.dev/free/daristead/DESIGN.md
+- Averener: [`plugins/averener/skills/averener-design-system/SKILL.md`](plugins/averener/skills/averener-design-system/SKILL.md), set up from https://gentom.dev/free/averener/DESIGN.md
 - Yomberley: [`plugins/yomberley/skills/yomberley-design-system/SKILL.md`](plugins/yomberley/skills/yomberley-design-system/SKILL.md), set up from https://gentom.dev/free/yomberley/DESIGN.md
 - Jarbazen: [`plugins/jarbazen/skills/jarbazen-design-system/SKILL.md`](plugins/jarbazen/skills/jarbazen-design-system/SKILL.md), set up from https://gentom.dev/free/jarbazen/DESIGN.md
-- Yelgarin: [`plugins/yelgarin/skills/yelgarin-design-system/SKILL.md`](plugins/yelgarin/skills/yelgarin-design-system/SKILL.md), set up from https://gentom.dev/free/yelgarin/DESIGN.md
 - Fellwick: [`plugins/fellwick/skills/fellwick-design-system/SKILL.md`](plugins/fellwick/skills/fellwick-design-system/SKILL.md), set up from https://gentom.dev/free/fellwick/DESIGN.md
 <!-- free-plugins:end -->
 

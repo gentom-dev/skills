@@ -29,10 +29,190 @@
       "category": "Design"
     },
     {
+      "name": "umloquin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/umloquin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "quenviset",
+      "source": {
+        "source": "local",
+        "path": "./plugins/quenviset"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "halgalyn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/halgalyn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "ordowen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ordowen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "verligow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/verligow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
       "name": "temgadrey",
       "source": {
         "source": "local",
         "path": "./plugins/temgadrey"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "selliley",
+      "source": {
+        "source": "local",
+        "path": "./plugins/selliley"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "lorneray",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lorneray"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "pilaston",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pilaston"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "jorashaw",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jorashaw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "tarnhold",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tarnhold"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "salukell",
+      "source": {
+        "source": "local",
+        "path": "./plugins/salukell"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "ralbaton",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ralbaton"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "neldoford",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neldoford"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "daristead",
+      "source": {
+        "source": "local",
+        "path": "./plugins/daristead"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "averener",
+      "source": {
+        "source": "local",
+        "path": "./plugins/averener"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -57,18 +237,6 @@
       "source": {
         "source": "local",
         "path": "./plugins/jarbazen"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Design"
-    },
-    {
-      "name": "yelgarin",
-      "source": {
-        "source": "local",
-        "path": "./plugins/yelgarin"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -141,6 +309,30 @@
       "source": {
         "source": "local",
         "path": "./plugins/brisora"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "corvane",
+      "source": {
+        "source": "local",
+        "path": "./plugins/corvane"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "yelgarin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yelgarin"
       },
       "policy": {
         "installation": "AVAILABLE",
